@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin — Awanoush'shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+
+  <!-- Connexion -->
+  <section class="login" id="loginView">
+    <form class="login-box" id="loginForm">
+      <img src="/logo.jpg" alt="Awanoush'shop" />
+      <h1>Espace admin</h1>
+      <p>Connectez-vous pour gérer votre boutique.</p>
+      <input type="password" name="password" placeholder="Mot de passe" required autocomplete="current-password" />
+      <button class="btn primary" type="submit">Se connecter</button>
+      <p class="err" id="loginErr"></p>
+    </form>
+  </section>
+
+  <!-- Application -->
+  <div class="app" id="appView" hidden>
+    <aside class="side">
+      <a class="brand" href="/" target="_blank"><img src="/logo.jpg" alt="" /><span>Awanoush'shop</span></a>
+      <nav>
+        <button class="tab active" data-tab="orders">🧾 Commandes <b class="pill" id="newCount" hidden>0</b></button>
+        <button class="tab" data-tab="products">👗 Produits</button>
+        <button class="tab" data-tab="settings">⚙️ Paramètres</button>
+      </nav>
+      <div class="side-foot">
+        <a href="/" target="_blank">↗ Voir le site</a>
+        <button id="logout">Se déconnecter</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- COMMANDES -->
+      <section class="view" id="view-orders">
+        <header class="top">
+          <div><h2>Commandes</h2><p class="muted" id="lastSync"></p></div>
+          <button class="btn" id="refresh">↻ Actualiser</button>
+        </header>
+        <div class="stats" id="stats"></div>
+        <div class="toolbar">
+          <div class="filters" id="statusFilters"></div>
+          <input type="search" id="orderSearch" placeholder="Rechercher (nom, téléphone, N°)…" />
+        </div>
+        <div class="orders" id="orders"></div>
+      </section>
+
+      <!-- PRODUITS -->
+      <section class="view" id="view-products" hidden>
+        <header class="top">
+          <div><h2>Produits</h2><p class="muted" id="prodCount"></p></div>
+          <button class="btn primary" id="newProduct">+ Nouveau produit</button>
+        </header>
+        <div class="pgrid" id="pgrid"></div>
+      </section>
+
+      <!-- PARAMÈTRES -->
+      <section class="view" id="view-settings" hidden>
+        <header class="top"><div><h2>Paramètres</h2><p class="muted">Ces informations s'affichent sur le site.</p></div></header>
+        <form class="card form" id="settingsForm">
+          <h3>Contact</h3>
+          <div class="row">
+            <label>Numéro WhatsApp (format international, chiffres seulement)<input name="whatsappNumber" required placeholder="2250789588767" /></label>
+            <label>Téléphone affiché<input name="phoneDisplay" placeholder="+225 07 89 58 87 67" /></label>
+          </div>
+          <label>Ville affichée<input name="city" placeholder="Abidjan, Côte d'Ivoire" /></label>
+          <h3>Livraison</h3>
+          <div class="row">
+            <label>Frais de livraison (FCFA)<input name="deliveryFee" type="number" min="0" step="100" /></label>
+            <label>Livraison offerte à partir de (FCFA)<input name="freeDeliveryFrom" type="number" min="0" step="1000" /></label>
+          </div>
+          <h3>Numéros Mobile Money</h3>
+          <p class="muted small">Affichés au client après sa commande pour qu'il vous envoie l'argent. Laissez vide si vous préférez l'envoyer par WhatsApp.</p>
+          <div class="row">
+            <label>Orange Money<input name="mm_Orange Money" placeholder="07 00 00 00 00" /></label>
+            <label>MTN MoMo<input name="mm_MTN MoMo" placeholder="05 00 00 00 00" /></label>
+          </div>
+          <div class="row">
+            <label>Moov Money<input name="mm_Moov Money" placeholder="01 00 00 00 00" /></label>
+            <label>Wave<input name="mm_Wave" placeholder="07 00 00 00 00" /></label>
+          </div>
+          <button class="btn primary" type="submit">Enregistrer</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal produit -->
+  <div class="modal" id="productModal">
+    <form class="modal-box form" id="productForm">
+      <button type="button" class="x" data-close>✕</button>
+      <h3 id="pfTitle">Nouveau produit</h3>
+      <div class="pf-grid">
+        <div>
+          <label class="drop" id="drop">
+            <img id="pfPreview" alt="" hidden />
+            <span id="dropText">📷 Cliquez ou glissez une photo ici</span>
+            <input type="file" accept="image/*" id="pfFile" hidden />
+          </label>
+          <label>…ou lien d'une image (https://)<input name="imageUrl" placeholder="https://…" /></label>
+        </div>
+        <div>
+          <div class="row">
+            <label>Marque (optionnel)<input name="brand" maxlength="60" placeholder="Ex : Hermès, Dior, Gucci…" /></label>
+            <label>Nom du produit<input name="name" required maxlength="120" placeholder="Ex : Sandales Oran cuir" /></label>
+          </div>
+          <div class="row">
+            <label>Catégorie
+              <select name="category" required>
+                <option value="chaussures">Chaussures femme</option>
+                <option value="sacs">Sacs à main</option>
+                <option value="homme">Homme</option>
+                <option value="accessoires">Accessoires</option>
+              </select>
+            </label>
+            <label>Badge
+              <select name="badge">
+                <option value="">Aucun</option>
+                <option>Nouveau</option>
+                <option>Promo</option>
+                <option>Best-seller</option>
+              </select>
+            </label>
+          </div>
+          <div class="row">
+            <label>Prix (FCFA)<input name="price" type="number" min="1" step="50" required /></label>
+            <label>Ancien prix (barré, optionnel)<input name="oldPrice" type="number" min="0" step="50" /></label>
+          </div>
+          <div class="row">
+            <label>Stock (vide = illimité)<input name="stock" type="number" min="0" /></label>
+            <label class="check"><input type="checkbox" name="visible" checked /> Visible sur le site</label>
+          </div>
+          <label>Tailles (séparées par des virgules)<input name="sizes" placeholder="S, M, L, XL  ou  38, 39, 40  ou  Unique" /></label>
+          <label>Couleurs
+            <div class="colors" id="pfColors"></div>
+          </label>
+          <label>Description<textarea name="description" rows="3" maxlength="2000"></textarea></label>
+        </div>
+      </div>
+      <p class="err" id="pfErr"></p>
+      <div class="actions">
+        <button type="button" class="btn danger" id="pfDelete" hidden>Supprimer</button>
+        <span></span>
+        <button type="button" class="btn" data-close>Annuler</button>
+        <button type="submit" class="btn primary">Enregistrer</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

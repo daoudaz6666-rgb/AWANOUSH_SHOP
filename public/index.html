@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Awanoush'shop — Boutique en ligne à Abidjan</title>
+  <meta name="description" content="Awanoush'shop, boutique en ligne à Abidjan : chaussures de marque pour femme, sacs à main, accessoires et sélection homme. Livraison rapide, paiement Mobile Money ou à la livraison." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Bandeau annonce -->
+  <div class="announce">
+    <div class="announce-track">
+      <span>🚚 Livraison offerte dès 50 000 FCFA</span>
+      <span>📱 Paiement Orange Money · MTN · Moov · Wave</span>
+      <span>💬 Commandez directement sur WhatsApp</span>
+      <span>👠 Nouveaux arrivages : chaussures & sacs de marque</span>
+      <span>🚚 Livraison offerte dès 50 000 FCFA</span>
+      <span>📱 Paiement Orange Money · MTN · Moov · Wave</span>
+      <span>💬 Commandez directement sur WhatsApp</span>
+      <span>👠 Nouveaux arrivages : chaussures & sacs de marque</span>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo"><img src="logo.jpg" alt="" /><span class="logo-text">Awanoush'shop<small>Boutique en ligne</small></span></a>
+      <nav class="nav" id="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#collections">Collections</a>
+        <a href="#boutique">Boutique</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Rechercher">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartOpen" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <input type="search" id="searchInput" placeholder="Rechercher une marque, un sac, des escarpins…" />
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">Chaussures · Sacs · Accessoires</span>
+        <h1>Le chic,<br/>de la tête <em>aux pieds</em>.</h1>
+        <p>Chaussures de marque, sacs à main et accessoires sélectionnés avec soin pour elle, avec une sélection pour lui. Livrés chez vous à Abidjan.</p>
+        <div class="hero-cta">
+          <a href="#boutique" class="btn btn-primary">Découvrir la boutique
+            <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="#collections" class="btn btn-ghost">Voir les collections</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="2500">0</strong><span>Clientes & clients</span></div>
+          <div><strong data-count="300">0</strong><span>Modèles</span></div>
+          <div><strong>4.9★</strong><span>Satisfaction</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img hero-img-main">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80" alt="Sac à main en cuir" />
+        </div>
+        <div class="hero-img hero-img-small">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Escarpins dorés" />
+        </div>
+        <div class="hero-badge">
+          <span>-30%</span>
+          <small>sur une sélection de sacs</small>
+        </div>
+        <div class="hero-card">
+          <div class="dot"></div>
+          <div>
+            <strong>Commande reçue !</strong>
+            <small>Aïcha de Cocody · il y a 2 min</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avantages -->
+  <section class="perks">
+    <div class="container perks-grid">
+      <div class="perk"><div class="perk-ic">🚚</div><div><strong>Livraison rapide</strong><span>24-48h à Abidjan</span></div></div>
+      <div class="perk"><div class="perk-ic">📱</div><div><strong>Mobile Money</strong><span>Orange, MTN, Moov, Wave</span></div></div>
+      <div class="perk"><div class="perk-ic">💵</div><div><strong>Paiement à la livraison</strong><span>Payez en recevant</span></div></div>
+      <div class="perk"><div class="perk-ic">🔁</div><div><strong>Échange facile</strong><span>Sous 7 jours</span></div></div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nos univers</span>
+        <h2>Explorez nos collections</h2>
+      </div>
+      <div class="collections">
+        <a class="collection big" data-filter="chaussures" href="#boutique">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" alt="Chaussures femme" />
+          <div class="collection-label"><h3>Chaussures femme</h3><span>Escarpins, sandales, sneakers →</span></div>
+        </a>
+        <a class="collection" data-filter="sacs" href="#boutique">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80" alt="Sacs à main" />
+          <div class="collection-label"><h3>Sacs à main</h3><span>Cuir, cabas, pochettes →</span></div>
+        </a>
+        <a class="collection" data-filter="homme" href="#boutique">
+          <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=700&q=80" alt="Sélection homme" />
+          <div class="collection-label"><h3>Homme</h3><span>Mocassins, baskets →</span></div>
+        </a>
+        <a class="collection wide" data-filter="accessoires" href="#boutique">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80" alt="Accessoires" />
+          <div class="collection-label"><h3>Accessoires</h3><span>Montres, lunettes, ceintures →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Boutique -->
+  <section class="section shop" id="boutique">
+    <div class="container">
+      <div class="section-head row">
+        <div>
+          <span class="eyebrow">La boutique</span>
+          <h2>Nos pièces coups de cœur</h2>
+        </div>
+        <select id="sortSelect" class="sort">
+          <option value="default">Trier : Recommandés</option>
+          <option value="price-asc">Prix croissant</option>
+          <option value="price-desc">Prix décroissant</option>
+          <option value="promo">Promotions d'abord</option>
+        </select>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">Tout</button>
+        <button class="chip" data-filter="chaussures">Chaussures femme</button>
+        <button class="chip" data-filter="sacs">Sacs à main</button>
+        <button class="chip" data-filter="homme">Homme</button>
+        <button class="chip" data-filter="accessoires">Accessoires</button>
+        <button class="chip" data-filter="promo">Promos</button>
+      </div>
+      <div class="products" id="products"></div>
+      <p class="empty" id="emptyState" hidden>Aucun produit ne correspond à votre recherche.</p>
+    </div>
+  </section>
+
+  <!-- Bannière promo -->
+  <section class="promo">
+    <div class="container promo-inner">
+      <div>
+        <span class="eyebrow light">Offre limitée</span>
+        <h2>Jusqu'à -30% sur une sélection de sacs & chaussures</h2>
+        <p>Profitez-en avant la fin du mois. Stocks limités !</p>
+      </div>
+      <div class="countdown" id="countdown">
+        <div><strong id="cdD">00</strong><span>Jours</span></div>
+        <div><strong id="cdH">00</strong><span>Heures</span></div>
+        <div><strong id="cdM">00</strong><span>Min</span></div>
+        <div><strong id="cdS">00</strong><span>Sec</span></div>
+      </div>
+      <a href="#boutique" class="btn btn-gold" data-jump="promo">J'en profite</a>
+    </div>
+  </section>
+
+  <!-- Avis -->
+  <section class="section" id="avis">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Ils nous font confiance</span>
+        <h2>Ce que disent nos clients</h2>
+      </div>
+      <div class="reviews">
+        <figure class="review">
+          <div class="stars">★★★★★</div>
+          <blockquote>« Mes escarpins sont arrivés en 24h, exactement comme sur les photos. Je recommande à 100% ! »</blockquote>
+          <figcaption><span class="avatar">A</span><div><strong>Aminata K.</strong><small>Cocody</small></div></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars">★★★★★</div>
+          <blockquote>« Commande sur WhatsApp super simple, paiement Orange Money et livraison rapide. Parfait. »</blockquote>
+          <figcaption><span class="avatar">I</span><div><strong>Ibrahim S.</strong><small>Yopougon</small></div></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars">★★★★★</div>
+          <blockquote>« Mon sac à main a fait sensation au mariage. Les finitions sont vraiment soignées. »</blockquote>
+          <figcaption><span class="avatar">F</span><div><strong>Fatou D.</strong><small>Marcory</small></div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container news-inner">
+      <div>
+        <h2>Ne ratez aucun arrivage</h2>
+        <p>Les modèles de marque partent vite. Inscrivez-vous pour être prévenu·e en premier.</p>
+      </div>
+      <form class="news-form" id="newsForm">
+        <input type="email" required placeholder="Votre adresse e-mail" />
+        <button class="btn btn-primary" type="submit">S'inscrire</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo light"><img src="logo.jpg" alt="" /><span class="logo-text">Awanoush'shop</span></a>
+        <p>Votre boutique en ligne à Abidjan. Chaussures de marque, sacs à main et accessoires, livrés chez vous avec le sourire.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="TikTok">tt</a>
+          <a href="#" class="wa-link" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div>
+        <h4>Boutique</h4>
+        <a href="#boutique" data-jump="chaussures">Chaussures femme</a>
+        <a href="#boutique" data-jump="sacs">Sacs à main</a>
+        <a href="#boutique" data-jump="homme">Homme</a>
+        <a href="#boutique" data-jump="accessoires">Accessoires</a>
+      </div>
+      <div>
+        <h4>Aide</h4>
+        <a href="#">Livraison</a>
+        <a href="#">Retours & échanges</a>
+        <a href="#">Guide des tailles</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>📍 <span data-setting="city">Abidjan, Côte d'Ivoire</span></p>
+        <p>💬 <a class="wa-link" href="#"><span data-setting="phoneDisplay">+225 07 89 58 87 67</span></a></p>
+        <p>🚚 Livraison partout à Abidjan</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Awanoush'shop. Tous droits réservés.</span>
+      <span class="pay-icons"><b>Orange Money</b><b>MTN</b><b>Moov</b><b>Wave</b><b>Cash</b></span>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a class="wa-float wa-link" href="#" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+    <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5l-.3-.2Z"/></svg>
+  </a>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Panier -->
+  <aside class="drawer" id="cartDrawer" aria-label="Panier">
+    <div class="drawer-head">
+      <h3>Votre panier</h3>
+      <button class="icon-btn" data-close aria-label="Fermer">✕</button>
+    </div>
+    <div class="free-ship" id="freeShip"></div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="line"><span>Sous-total</span><strong id="cartSubtotal">0 FCFA</strong></div>
+      <div class="line muted"><span>Livraison</span><span id="cartDelivery">—</span></div>
+      <div class="line total"><span>Total</span><strong id="cartTotal">0 FCFA</strong></div>
+      <button class="btn btn-primary block" id="checkoutBtn">Commander</button>
+      <button class="btn btn-wa block" id="waQuickBtn">
+        <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Z"/></svg>
+        Commander via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Modal produit -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true">
+    <div class="modal-box product-modal">
+      <button class="icon-btn modal-close" data-close aria-label="Fermer">✕</button>
+      <div class="pm-img"><img id="pmImg" alt="" /></div>
+      <div class="pm-info">
+        <span class="pm-cat" id="pmCat"></span>
+        <h3 id="pmName"></h3>
+        <div class="pm-price" id="pmPrice"></div>
+        <p id="pmDesc"></p>
+        <div class="pm-opt">
+          <label>Couleur</label>
+          <div class="swatches" id="pmColors"></div>
+        </div>
+        <div class="pm-opt">
+          <label>Taille</label>
+          <div class="sizes" id="pmSizes"></div>
+        </div>
+        <div class="pm-opt">
+          <label>Quantité</label>
+          <div class="qty big">
+            <button id="pmMinus">−</button><span id="pmQty">1</span><button id="pmPlus">+</button>
+          </div>
+        </div>
+        <button class="btn btn-primary block" id="pmAdd">Ajouter au panier</button>
+        <ul class="pm-perks">
+          <li>✓ Livraison 24-48h</li>
+          <li>✓ Paiement à la livraison possible</li>
+          <li>✓ Échange sous 7 jours</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal commande -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-box checkout">
+      <button class="icon-btn modal-close" data-close aria-label="Fermer">✕</button>
+      <div id="checkoutStep">
+        <h3>Finaliser ma commande</h3>
+        <p class="muted">Remplissez vos informations, nous vous contactons pour confirmer.</p>
+        <form id="checkoutForm" class="form">
+          <div class="form-row">
+            <label>Nom complet<input name="name" required placeholder="Ex : Aminata Kaboré" /></label>
+            <label>Téléphone<input name="phone" required type="tel" placeholder="07 00 00 00 00" /></label>
+          </div>
+          <div class="form-row">
+            <label>Ville / Commune<input name="city" required placeholder="Abidjan, Cocody" /></label>
+            <label>Quartier / Repère<input name="address" required placeholder="Ex : Riviera 2, près de la pharmacie…" /></label>
+          </div>
+          <fieldset class="pay-methods">
+            <legend>Mode de paiement</legend>
+            <label class="pay"><input type="radio" name="payment" value="Orange Money" checked /><span><b class="pm-logo om">OM</b>Orange Money</span></label>
+            <label class="pay"><input type="radio" name="payment" value="MTN MoMo" /><span><b class="pm-logo mtn">MTN</b>MTN MoMo</span></label>
+            <label class="pay"><input type="radio" name="payment" value="Moov Money" /><span><b class="pm-logo moov">MV</b>Moov Money</span></label>
+            <label class="pay"><input type="radio" name="payment" value="Wave" /><span><b class="pm-logo wave">W</b>Wave</span></label>
+            <label class="pay"><input type="radio" name="payment" value="Paiement à la livraison" /><span><b class="pm-logo cash">₣</b>À la livraison</span></label>
+          </fieldset>
+          <label>Note (optionnel)<textarea name="note" rows="2" placeholder="Précisions sur la livraison, horaires…"></textarea></label>
+          <div class="summary" id="checkoutSummary"></div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary block" data-mode="form">Confirmer la commande</button>
+            <button type="submit" class="btn btn-wa block" data-mode="wa">Envoyer sur WhatsApp</button>
+          </div>
+        </form>
+      </div>
+      <div id="successStep" class="success" hidden></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
