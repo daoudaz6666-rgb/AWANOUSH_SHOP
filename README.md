@@ -47,6 +47,9 @@ En local, les données sont dans `data/db.json`.
 2. Envoyez-y le dossier (le fichier `.env` et `data/` sont exclus automatiquement par `.gitignore`).
 
 ### Étape C — Héberger sur Render
+**Méthode rapide (Blueprint)** : sur Render, *New → Blueprint* → choisissez le dépôt. Render lit le fichier `render.yaml`, il ne reste qu'à coller `ADMIN_PASSWORD` et `MONGODB_URI`, puis *Apply*.
+
+**Méthode manuelle** :
 1. Créez un compte sur https://render.com (connexion avec GitHub).
 2. *New → Web Service* → choisissez le dépôt `awanoush-shop`.
 3. Réglages :

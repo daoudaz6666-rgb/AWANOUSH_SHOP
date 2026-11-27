@@ -1,0 +1,17 @@
+# Configuration Render (Blueprint) : Render lit ce fichier et crée le service automatiquement.
+# Les deux secrets (ADMIN_PASSWORD, MONGODB_URI) vous seront demandés lors de la création.
+services:
+  - type: web
+    name: awanoush-shop
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/settings
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: MONGODB_URI
+        sync: false
